@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Bhavik Parmar
 
-<!--
-**Senkuu-001/Senkuu-001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Creative Frontend Developer
 
-Here are some ideas to get you started:
+I'm a frontend developer passionate about building modern, responsive, and interactive web experiences. I enjoy turning ideas into clean, functional interfaces with smooth animations and thoughtful user experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Working On
+
+* 🌐 Building modern websites with React
+* 🎨 Creating premium UI/UX with Tailwind CSS
+* ✨ Adding smooth animations using Framer Motion
+* 📚 Continuously learning JavaScript and frontend technologies
+
+### 🛠️ Tech Stack
+
+* HTML5
+* CSS3
+* JavaScript
+* React
+* Tailwind CSS
+* Framer Motion
+* Git & GitHub
+* C++
+
+### 🌱 Currently Learning
+
+* Advanced React
+* Performance Optimization
+* UI/UX Design Principles
+
+### 🎯 Goals
+
+* Build high-quality web applications
+* Contribute to open-source projects
+* Continuously improve as a developer
+
+> *"Building modern web experiences, one commit at a time."*
